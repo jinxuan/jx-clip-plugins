@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "youtube",
+  "name": "YouTube",
+  "version": 1,
+  "platforms": ["youtube"],
+  "run": ["uv", "run", "--project", ".", "--frozen", "--quiet", "python", "-m", "jxplugin_youtube"],
+  "needs": ["network"],
+  "os": ["darwin"],
+  "timeout_s": 3600,
+  "concurrency": 1
+}

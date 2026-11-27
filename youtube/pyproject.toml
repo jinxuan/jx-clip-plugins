@@ -1,0 +1,25 @@
+[project]
+name = "jxplugin-youtube"
+version = "1.0.0"
+description = "JX Clip processor plugin: YouTube captions + key frames (personal builds only)"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "jxplugin-shared",
+    "av>=19.0.2",
+    "pillow>=13.0.0",
+    "pyobjc-framework-vision>=13.0 ; sys_platform == 'darwin'",
+    "yt-dlp[default]>=2026.11.23",
+]
+
+[tool.uv.sources]
+jxplugin-shared = { path = "../_shared", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

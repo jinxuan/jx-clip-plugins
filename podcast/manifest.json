@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "podcast",
+  "name": "播客",
+  "version": 1,
+  "platforms": ["podcast"],
+  "run": ["uv", "run", "--project", ".", "--frozen", "--quiet", "python", "-m", "jxplugin_podcast"],
+  "needs": ["network", "claude", "ml"],
+  "os": ["darwin"],
+  "timeout_s": 7200,
+  "concurrency": 1
+}
